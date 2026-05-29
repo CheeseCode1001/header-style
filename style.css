@@ -1,0 +1,124 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #6ad61d;
+  --color-primary-dark: #58b617;
+
+  /* Neutral Colors */
+  --color-dark: #0f1115;
+  --color-dark-muted: #1a1d24;
+  --color-light: #f8fafc;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Google Sans Flex', sans-serif;
+
+  /* Core UI rules */
+  --sharp-edge: 0px;
+}
+
+/* Global Reset & Base */
+* {
+  box-sizing: border-box;
+  border-radius: var(--sharp-edge) !important;
+  /* Enforce sharp corners globally */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+/* Custom Utilities extending Tailwind */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+/* Typography styles */
+.display-title {
+  font-size: clamp(3rem, 8vw, 5rem);
+  letter-spacing: -0.02em;
+}
+
+/* Buttons (Coverly Style) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--color-dark);
+  color: var(--color-dark);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+/* Cards */
+.coverly-card {
+  background-color: var(--color-white);
+  border: 1px solid #e2e8f0;
+  padding: 2.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.coverly-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 8px 8px 0px 0px rgba(106, 214, 29, 0.2);
+  /* Sharp shadow */
+  transform: translateY(-4px);
+}
+
+/* Forms */
+.form-input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  background-color: var(--color-white);
+  transition: border-color 0.3s ease;
+  font-family: var(--font-sans);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
